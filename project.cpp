@@ -58,25 +58,21 @@ ChoiceWin GetWinnerOfGame(int pleyerComputer, int pleyerUser){
         return ChoiceWin::draw;
     }
     else {
-        switch(pleyerUser){
-        case ChoiceGame::stone :
-                if(pleyerComputer==ChoiceGame::paper){
-                    return ChoiceWin::Wincomputer;
-                    break;
-                }
-
-
+       switch (pleyerUser) {
+        case ChoiceGame::stone:
+            if (pleyerComputer == ChoiceGame::paper)
+                return ChoiceWin::Wincomputer;
+            break;
+    
         case ChoiceGame::paper:
-                if(pleyerComputer==ChoiceGame::scissor){
-                    return ChoiceWin::Wincomputer;
-                    break;
-                }
-
-        case ChoiceGame::scissor :
-                if(pleyerComputer==ChoiceGame::stone){
-                    return ChoiceWin::Wincomputer;
-                    break;
-                }
+            if (pleyerComputer == ChoiceGame::scissor)
+                return ChoiceWin::Wincomputer;
+            break;
+    
+        case ChoiceGame::scissor:
+            if (pleyerComputer == ChoiceGame::stone)
+                return ChoiceWin::Wincomputer;
+            break;
         }
     }
     return ChoiceWin::WinUsers;
